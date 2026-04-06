@@ -19,4 +19,12 @@ Current version 1.0.0 features:
 - Docker detection: Automatically displays all containers on system, gets cpu and ram stats, gets detailed information like image and ports being used.
 - Plugin system: Allows downloading of plugins based on DashPlugins contract to further expand functionality.
 
-Downloadable via NuGET: https://www.nuget.org/packages/LabDash/
+RoadMap:
+- Customizable UI: Allow users to customize the look and layout of their dashboard.
+- Security and Health: Aggregate server logs to collect potential vulnerbilaties or points of concern.
+- Notification engine so you always stay up to date on whats happening with you server.
+- Mobile app.
+- A more robust and dynamic plugin system that will allow integration for plugins not specifically made for LabDash.
+
+
+For more information on the plugin system: https://github.com/AymenTimmers/DashPlugins
